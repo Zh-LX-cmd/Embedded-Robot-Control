@@ -1,0 +1,9 @@
+[submodule "Chassis/ACE_ECF_26"]
+	path = Chassis/ACE_ECF_26
+	url = https://github.com/DGUT-ACE-EMBEDDED/ACE_ECF_26
+[submodule "BigYaw/ACE_ECF_26"]
+	path = BigYaw/ACE_ECF_26
+	url = https://github.com/DGUT-ACE-EMBEDDED/ACE_ECF_26
+[submodule "SmallGimbal/ACE_ECF_26"]
+	path = SmallGimbal/ACE_ECF_26
+	url = https://github.com/DGUT-ACE-EMBEDDED/ACE_ECF_26

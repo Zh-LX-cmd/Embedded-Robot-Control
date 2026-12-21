@@ -1,0 +1,44 @@
+
+
+GraphedExpression="(((Chassis_Ctrl_n::Chassis_Ctrl_c::GetInstance::instance).Forward_ctrl).Struct).can_fire", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#e56a6f, Show=0
+OpenDocument="main.c", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/Core/Src/main.c", Line=67
+OpenDocument="rm_cilent_ui.cpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/App/UI/rm_cilent_ui.cpp", Line=410
+OpenDocument="ui_task.cpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/Task/UI/ui_task.cpp", Line=0
+OpenDocument="startup_stm32h723xx.s", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/startup_stm32h723xx.s", Line=50
+OpenDocument="Chassis_Task.cpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/Task/Chassis/Chassis_Task.cpp", Line=9
+OpenDocument="tasks.c", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/Middlewares/Third_Party/FreeRTOS/Source/tasks.c", Line=1339
+OpenDocument="usb.cpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/App/USB/usb.cpp", Line=97
+OpenDocument="usb.hpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/App/USB/usb.hpp", Line=0
+OpenDocument="motor_base_def.hpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/ACE_ECF_26/module/motor/motor_base_def.hpp", Line=126
+OpenDocument="Chassis_Ctrl.cpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/App/Chassis/Chassis_Ctrl.cpp", Line=490
+OpenDocument="DM_Ctrl.hpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/App/DM/DM_Ctrl.hpp", Line=9
+OpenDocument="dji_driver.cpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/ACE_ECF_26/module/motor/DJI/dji_driver.cpp", Line=534
+OpenDocument="fdcan.h", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/Core/Inc/fdcan.h", Line=3
+OpenDocument="DM_Ctrl.cpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/App/DM/DM_Ctrl.cpp", Line=0
+OpenDocument="Chassis_Behavior.cpp", FilePath="D:/dev/ACE/SteerSentry_2026/Chassis/App/Chassis/Chassis_Behavior.cpp", Line=351
+OpenToolbar="Debug", Floating=0, x=0, y=0
+OpenWindow="Call Stack", DockArea=RIGHT, x=0, y=2, w=548, h=196, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Source Files", DockArea=LEFT, x=0, y=0, w=853, h=607, TabPos=1, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Disassembly", DockArea=RIGHT, x=0, y=1, w=548, h=214, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Break & Tracepoints", DockArea=LEFT, x=0, y=0, w=853, h=607, TabPos=2, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VectorCatchIndexMask=254
+OpenWindow="Local Data", DockArea=RIGHT, x=0, y=0, w=548, h=214, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Watched Data 1", DockArea=LEFT, x=0, y=0, w=853, h=607, TabPos=0, TopOfStack=1, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Data Sampling", DockArea=BOTTOM, x=0, y=0, w=2560, h=776, TabPos=1, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=0, UniformSampleSpacing=0
+OpenWindow="Timeline", DockArea=BOTTOM, x=0, y=0, w=2560, h=776, TabPos=0, TopOfStack=1, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, DataPaneShown=1, PowerPaneShown=0, CodePaneShown=0, PinCursor="Cursor Movable", TimePerDiv="500 ms / Div", TimeStampFormat="Time", DataGraphDrawAsPoints=0, DataGraphLegendShown=1, DataGraphUniformSampleSpacing=0, DataGraphLegendPosition="0;562", DataGraphShowNamesAtCursor=0, PowerGraphDrawAsPoints=0, PowerGraphLegendShown=0, PowerGraphAvgFilterTime=Off, PowerGraphAvgFilterLen=Off, PowerGraphUniformSampleSpacing=0, PowerGraphLegendPosition="2333;-69", CodeGraphLegendShown=0, CodeGraphLegendPosition="2349;0"
+SmartViewPlugin="", Page="", Toolbar="Hidden", Window="SmartView 1"
+TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";" (((Chassis_Ctrl_n::Chassis_Ctrl_c::GetInstance::instance).Forward_ctrl).Struct).can_fire"], ColWidths=[100;100;100]
+TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Type";"Value";"Min";"Max";"Average";"# Changes";"Min. Change";"Max. Change"], ColWidths=[966;244;100;100;100;124;110;126;690]
+TableHeader="Vector Catches", SortCol="", SortOrder="ASCENDING", VisibleCols=["";"Vector Catch";"Description"], ColWidths=[50;300;964]
+TableHeader="Break & Tracepoints", SortCol="Extras", SortOrder="ASCENDING", VisibleCols=["";"Type";"Location";"Extras"], ColWidths=[100;100;100;553]
+TableHeader="Source Files", SortCol="File", SortOrder="ASCENDING", VisibleCols=["File";"Status";"Size";"#Insts";"Path"], ColWidths=[260;100;100;100;1374]
+TableHeader="Local Data", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Location";"Size";"Type";"Access";"Scope"], ColWidths=[385;260;102;100;100;0;100]
+TableHeader="Call Stack", SortCol="Function", SortOrder="ASCENDING", VisibleCols=["Function";"Stack Frame";"Source";"PC";"Return Address";"Stack Used"], ColWidths=[189;153;187;100;130;100]
+TableHeader="Power Sampling", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";"Ch 0"], ColWidths=[100;100;100]
+TableHeader="RegisterSelectionDialog", SortCol="None", SortOrder="ASCENDING", VisibleCols=[], ColWidths=[]
+TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Value";"Location";"Refresh";"Access"], ColWidths=[466;100;134;153;100]
+TableHeader="TargetExceptionDialog", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Address";"Description"], ColWidths=[200;100;100;366]
+WatchedExpression="Chassis_Ctrl_n::Chassis_Ctrl_c::GetInstance::instance", RefreshRate=1, DisplayFormat=DISPLAY_FORMAT_BINARY, Window=Watched Data 1
+WatchedExpression="yaw_theta", RefreshRate=1, Window=Watched Data 1
+WatchedExpression="enemy_outpost_hp", RefreshRate=1, Window=Watched Data 1
+WatchedExpression="usb.cpp::data", Window=Watched Data 1
+WatchedExpression="(usb.cpp::Send_0x0303::data).target_position_x", RefreshRate=1, Window=Watched Data 1
